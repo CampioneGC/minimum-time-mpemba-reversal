@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the accompanying manuscript."
+title: "Minimum time for a Mpemba reversal in a three-state Markov chain with bounded exit rates"
+authors:
+  - family-names: Gu
+    given-names: Cang
+repository-code: "https://github.com/CampioneGC/minimum-time-mpemba-reversal"
+preferred-citation:
+  type: manuscript
+  title: "Minimum time for a Mpemba reversal in a three-state Markov chain with bounded exit rates"
+  authors:
+    - family-names: Gu
+      given-names: Cang
+  url: "https://github.com/CampioneGC/minimum-time-mpemba-reversal/blob/main/manuscript1.pdf"
