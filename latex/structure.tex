@@ -1,0 +1,129 @@
+\subsection{The path through the ground state}\label{sec:reduction}
+
+\begin{lemma}\label{lem:refresh}
+The generator $R_0=R-\rho(R)B$ is reversible and has a missing edge.
+Reversal occurs at the same times for $R_0$ and $R$. If $R$ has three
+edges and $t(R)<\infty$, some two-edge generator in $\mathcal R_\Gamma$
+reverses strictly earlier.
+\end{lemma}
+\begin{proof}
+The conductances $c_{ij}-\rho(R)\pi_i\pi_j$ are symmetric, nonnegative
+and zero for at least one pair. By~\eqref{eq:reset-law}, adding back
+$\rho(R)B$ multiplies both Lorenz heights above the diagonal by
+$e^{-\rho(R)t}$, so their order stays the same. On a three-edge graph
+$\rho(R)>0$. Subtracting $\rho(R)B$ lowers the exit rate at $i$ by
+$\rho(R)(1-\pi_i)$. If $t(R)<\infty$, $R_0$ must be the path $2$--$1$--$3$
+by Lemma~\ref{lem:paths}, with largest exit $0<M<\Gamma$. The generator
+$(\Gamma/M)R_0$ has first time $(M/\Gamma)t(R)<t(R)$, since the strict
+initial gap at $z_1$ and continuity give $t(R)>0$.
+\end{proof}
+
+\subsubsection{Rates and slow eigenfunctions on the path}
+
+On $2$--$1$--$3$ choose the scale of $u$ so that $u_2-u_1=1$.
+Its strict monotonicity gives $q=u_1-u_3>0$. Since $\pi\T u=0$,
+\begin{equation}\label{eq:uvw}
+ u=(0,1,-q)\T-m\one,\qquad
+ m=\pi_2-q\pi_3,\qquad n=\pi_2+q^2\pi_3-m^2,\qquad
+ w=\diag(\pi)u,\quad v=w/n ,
+\end{equation}
+where $n>0$. Conversely, for any $q>0$ take $R_{12}=1-m$ and
+$R_{13}=1+m/q$, both positive, and set the reverse rates by detailed
+balance. Then $(R\T u)_i=-u_i$ at $i=2,3$ and also at $i=1$ by taking
+the $\pi$-weighted sum. This monotone $u$ is the slow eigenfunction.
+Its two endpoint equations fix $R_{12}/R_{13}$.
+
+For any zero-sum $V$, write $d_q(V)=V_2-qV_3=u\T V$. Reversal
+requires $d_q(H-C)d_q(H+C)<0$. The two factors vanish at $q_-$
+and $q_+$, respectively. The function $s$ decreases in each argument since it is symmetric and
+$\partial_xs(x,y)=-(1+y+y^2)/(x+y+xy)^2<0$. Also $q_+$ is the weighted
+mean of $s(b,h)$ and $s(b,c)$ with weights $H_3,C_3$. Thus
+\begin{equation}\label{eq:interval}
+ q_-<q_0<q_+<s(b,c)<s(b,b)<1/b .
+\end{equation}
+The product is negative exactly for $q\in\cI$. Setting the $3\to1$ rate
+to one gives
+\begin{align}
+ a(q)&=\frac{q(1+b^2+b^2q)}{b+(1+b)q},&
+ G(q)&=\begin{pmatrix}
+ -ba(q)-b^2&a(q)&1\\ ba(q)&-a(q)&0\\ b^2&0&-1
+ \end{pmatrix}.                                                  \label{eq:G}
+\end{align}
+The three exit rates are $ba+b^2$, $a$ and $1$. The equation at state 3
+gives $\lambda_s=q/(q+m)$. Since $\lambda_f+\lambda_s=-\operatorname{tr}G(q)$,
+their difference $\lambda_f-\lambda_s$ is
+\begin{equation}\label{eq:g}
+ g(q)=\frac{n}{\pi_1(q+m)}
+     =\frac{b[1+b^2+2b^2q+b(1+b)q^2]}{b+(1+b)q}.
+\end{equation}
+For $\Gamma G(q)$ set $k=e^{-\Gamma g(q)t}$. Divide each deviation
+$e^{\Gamma G(q)t}V$ by its slow exponential $e^{-\Gamma\lambda_s t}$ to obtain
+\begin{equation}\label{eq:X}
+ X_V(q,k)=kV+(1-k)P_qV,\qquad P_qV=v(q)d_q(V),\qquad V=H,C.
+\end{equation}
+Every generator that gives a finite reversal can thus be written uniquely as
+\begin{equation}\label{eq:decomposition}
+ R=\gamma G(q)+\rho B,\qquad \rho=\rho(R),\quad
+ \gamma>0,\quad q\in\cI .
+\end{equation}
+Indeed, $R-\rho B$ is a path. Its $3\to1$ rate fixes $\gamma$ and its
+slow eigenfunction fixes $q$. By~\eqref{eq:reset-law}, $t(R)=t(G(q))/\gamma$.
+
+\subsection{Reversal times and reset rates}\label{sec:exist}
+
+At $q=q_0$ the hot slow component is $P_{q_0}H=0$. The cold one,
+$A=P_{q_0}C$, is nonzero because $d_{q_0}(C)=C_3[s(b,c)-s(b,h)]>0$.
+\begin{proposition}\label{prop:upper}
+Let $\ext F_z$ be the set of vertices of $F_z$ in~\eqref{eq:lorenz}.
+At the two capacities $z_j$ in~\eqref{eq:z}, put
+\[
+ r_j=\min_{\substack{f\in\ext F_{z_j}\\ f\T A>0}}
+          \frac{\Lambda_H(z_j)-f\T C}{f\T A}\quad(j=1,2).
+\]
+Each $r_j$ is positive and finite. For $R=\Gamma G(q_0)$ reversal holds
+exactly for $t\ge t_0$, where
+\begin{equation}\label{eq:attainable-upper}
+ t_0=\frac{\log(1+\max\{r_1,r_2\})}{\Gamma g(q_0)}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Divide~\eqref{eq:X} by $k$ and put $r=k^{-1}-1$. We compare $H$ and
+$C+rA$ at $z_1,z_2$. At each vertex $f$ of $F_{z_j}$ we have $f\T C<\Lambda_H(z_j)$.
+Thus $f\T(C+rA)\ge\Lambda_H(z_j)$ exactly when
+$f\T A>0$ and $r\ge(\Lambda_H(z_j)-f\T C)/(f\T A)$. Such a vertex
+exists since $\Lambda_A(z_j)>0$. Taking the minimum over vertices
+and then the maximum over $j$ gives~\eqref{eq:attainable-upper}.
+\end{proof}
+
+Put $L_h=L_{p(h)}$, $L_c=L_{p(c)}$ and $\ell_h(z)=1-L_h(1-z)$.
+The minimum at unit exit-rate bound satisfies
+\begin{equation}\label{eq:bracket}
+ \sup_{0<z<1}\log\frac{L_h(z)-\ell_h(z)}{L_c(z)-\ell_h(z)}
+       \ \le\ T_*\ \le\ \frac{\log(1+\max\{r_1,r_2\})}{g(q_0)} .
+\end{equation}
+The chance of no Poisson update by $t$ is $s=e^{-\Gamma t}$. Hence
+$e^{Rt}=sI+(1-s)S_t$ with $S_t$ stochastic and $\pi$-preserving, so
+$S_t\T F_z\subset F_z$. On $F_z$, $f\T p(h)$ has minimum $\ell_h(z)$
+by taking the complement $\one-f$. A test attaining $L_h(z)$ gives a hot
+height of at least $sL_h(z)+(1-s)\ell_h(z)$ after time $t$. The cold
+height is at most $L_c(z)$. At reversal, $sL_h(z)+(1-s)\ell_h(z)\le L_c(z)$.
+Solving for $\Gamma t$ gives the lower bound since $\ell_h(z)<z<L_c(z)$
+for $0<z<1$. Choosing $q=q_0$ gives the upper bound.
+
+\begin{corollary}\label{cor:penalty}
+Fix the reset rate $\rho=\rho(R)$ in~\eqref{eq:refresh}. For
+$0\le\rho<\Gamma/(1-\pi_3)$, the minimum first reversal time is
+\begin{equation}\label{eq:penalty}
+ \frac{T_*}{\Gamma-\rho(1-\pi_3)} .
+\end{equation}
+At $\rho=\Gamma/(1-\pi_3)$, $t(R)=+\infty$. Over graphs with all three
+edges present, the infimum is $\tv(\Gamma)$ and no such graph attains it.
+\end{corollary}
+\begin{proof}
+The largest exit of $\gamma G(q)+\rho B$ is $\gamma+\rho(1-\pi_3)$
+(Section~\ref{sec:graph-proof}). Take a minimizing $q$ from
+Theorem~\ref{thm:graph} and the largest allowed $\gamma=\Gamma-\rho(1-\pi_3)$.
+This gives $T_*/\gamma$ for $\gamma>0$. At the endpoint no positive
+$\gamma$ remains. Three edges require $\rho>0$, and the minimum tends
+to $\tv(\Gamma)$ as $\rho\downarrow0$.
+\end{proof}

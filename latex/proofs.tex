@@ -1,0 +1,203 @@
+\section{Proofs of the main results}\label{sec:proofs}
+\subsection{The fastest path}\label{sec:graph-proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:graph}]
+The exit rates of $G(q)$ at states 1, 2 and 3 are $ba(q)+b^2$, $a(q)$
+and $1$, respectively. By~\eqref{eq:G}, $a$ increases with $q$, since
+\[
+ a'(q)=\frac{b(1+b^2)+2b^3q+b^2(1+b)q^2}{[b+(1+b)q]^2}>0.
+\]
+By~\eqref{eq:interval}, $q<s(b,b)$ whenever reversal occurs. At this upper bound,
+\[
+ a(s(b,b))=\frac{2(1-b^2)}{b+2}<1,\qquad
+ 1-b^2-b\,a(s(b,b))=\frac{(1-b^2)(2-b)}{b+2}>0.
+\]
+It follows that $a(q)<1$ and $ba(q)+b^2<1$ for $q\in\cI$. Thus
+state 3 has the largest exit rate, equal to one. In particular,
+$\Gamma G(q_0)$ obeys the bound and has a finite first time $t_0$ by
+Proposition~\ref{prop:upper}.
+
+Allow disconnected graphs for the moment. The three nonnegative
+conductances satisfy $\sum_{i\ne j}c_{ij}\le\Gamma\pi_j$ for each $j$,
+so they range over a compact set. For $0\le t\le t_0$, each Lorenz
+height is continuous in the conductances and $t$, since $e^{Rt}$ is
+continuous and $F_z$ in~\eqref{eq:lorenz} is compact. The pairs $(R,t)$
+at which the hot curve lies below or on the cold curve form a closed
+subset of this compact product. It contains $(\Gamma G(q_0),t_0)$ and
+therefore has a least time. That time is positive since at $t=0$ the
+hot height at $z_1$ is strictly larger.
+
+Lemma~\ref{lem:paths} rules out disconnected graphs and paths ending
+at state 1. For any three-edge graph that reverses, Lemma~\ref{lem:refresh}
+gives a strictly faster two-edge graph. Every minimizer must therefore
+be $\gamma G(q)$ for some $q\in\cI$. Its largest exit rate is $\gamma$.
+If $\gamma<\Gamma$, multiplying the generator by $\Gamma/\gamma$ makes
+the reversal earlier. Hence $\gamma=\Gamma$ and $R_{13}=\Gamma$.
+Adding $\rho B$ raises the exit at state $i$ by $\rho(1-\pi_i)$. Since
+$\pi_3$ is the smallest bath mass, state 3 still has the largest exit,
+$\gamma+\rho(1-\pi_3)$, as used in Corollary~\ref{cor:penalty}.
+\end{proof}
+
+\subsection{Finding all minimizing rates}\label{sec:finite-proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:finite}]
+In step~2 of Algorithm~1 each division point solves an equation of
+degree at most two over $\mathbb Q(b,c,h)$. If $l$ of the 16 coefficients
+$d_j$ are nonzero, at most $2\binom{l+1}{2}+2(16-l)\le272$ points
+arise in this step. On any interval between them, the bounds $-A_j/d_j$
+stay in the same order and each $A_j$ with $d_j=0$ keeps its sign.
+Testing one interior point therefore tells us which cold orders satisfy
+the inequalities and which polynomial gives the largest allowed $\omega$.
+The separate endpoint tests include a $q$ that works only at a division
+point.
+
+On each such interval where reversal is possible, differentiate the first
+time $\tau=-\log K/g$. Away from the zeros of $g'$,
+\eqref{eq:stationary} gives
+\[
+ \tau'(q)=\frac{g'(q)}{g(q)^2}F(q),\qquad
+ F'(q)=\frac{K'}{K}-g'W-gW'=-gW' .
+\]
+If the rational function $W$ is nonconstant, $W'$ has finitely many
+zeros. Between them $W'$ keeps its sign, so $F$ is strictly monotone.
+There is one interior zero of $F$ precisely when its one-sided limits
+have opposite signs. Step~4 also tests each zero of $W'$ itself.
+If $W$ is constant on an interval, $K'/K=Wg'$ is an identity of
+rational functions. As $q\to\infty$, $K'/K\to0$ and $g'\to b^2>0$
+by~\eqref{eq:g}. Hence $W=0$ and $F=\log K<0$ on that interval.
+The same limit shows that the rational function $g'$ has finitely many
+zeros, all tested in step~3 on intervals where $U$ exists.
+
+By Theorem~\ref{thm:graph} the minimum occurs in $\cI$. Each minimizer
+is either a division point tested by the algorithm or an interior point
+with $\tau'=0$. Thus all minimizers belong to the finite set $\cC$.
+Equation~\eqref{eq:K} is the first time for each $q\in\cC$, so taking
+the minimum proves~\eqref{eq:main-time}.
+\end{proof}
+
+\subsection{The fastest rates near the bath}\label{sec:near-proof}
+\begin{proof}[Proof of Theorem~\ref{thm:near}]
+Take the solution $(\bar q,\bar k)$ of the two contact equations in
+Section~\ref{sec:near}. Since $\bar q\to q_0$ and $0<q_0<s(b,b)$,
+the exit rates of $\Gamma G(\bar q)$ obey the bound by the calculation
+in Section~\ref{sec:graph-proof}. Also $0<\bar k<1$ by~\eqref{eq:kappa}.
+The corresponding time is $-\log\bar k/(\Gamma g(\bar q))$.
+
+At this pair, $X_H/\delta\to W$ and $X_C/\delta\to V$. Draw chords
+joining the heights of the cold polygon $\Phi$ at $0,z_1,z_2,1$.
+By~\eqref{eq:chord} the slopes of these chords are
+$W_3/\pi_3,W_2/\pi_2,W_1/\pi_1$, in that order. The cold polygon
+changes slope at $\pi_2$ and $\pi_2+\pi_1$, and
+\begin{equation}\label{eq:interlace}
+ 0<z_1<\pi_2<z_2<\pi_2+\pi_1<1 .
+\end{equation}
+The first chord lies on the first cold segment, of slope $V_2/\pi_2$.
+The second covers part of each of the first two cold segments, so its slope is
+\[
+ \frac{W_2}{\pi_2}
+ =\frac{(\pi_2-z_1)(V_2/\pi_2)+(z_2-\pi_2)(V_1/\pi_1)}{z_2-z_1}.
+\]
+This is strictly between $V_2/\pi_2$ and $V_1/\pi_1$. The third chord
+crosses the last cold vertex, so its slope is strictly below $V_1/\pi_1$.
+Thus $W_3/\pi_3>W_2/\pi_2>W_1/\pi_1$ (Figure~\ref{fig:contacts}).
+For small positive $\delta$ the hot and cold ratios keep their strict
+limiting orders $(3,2,1)$ and $(2,1,3)$. The hot vertices are therefore
+at $z_1,z_2$, where the contact equations give equal heights. Each hot
+segment joins two points on the concave cold curve and lies at or below
+it. Reversal occurs. The curves agree on $[0,z_1]$, and at $z_2$ the
+cold slope lies strictly between the two adjacent hot slopes.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.05cm,y=.92cm,font=\small]
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (2,2.25);
+  \coordinate (Q) at (6,1.01);
+  \coordinate (E) at (7,0);
+  \coordinate (A) at ($(O)!.5!(P)$);
+  \coordinate (B) at ($(P)!.25!(Q)$);
+  \draw[->,thin] (-.10,0) -- (7.56,0) node[right] {$z$};
+  \draw[->,thin] (0,-.08) -- (0,2.75);
+  \foreach \p in {A,P,B,Q} {\draw[black!30,densely dotted] (\p) -- (\p |- O);}
+  \draw[black,very thick] (O)--(P)--(Q)--(E);
+  \draw[blue!65!black,line width=1.05pt,dash pattern=on 3.7pt off 2.5pt] (O)--(A)--(B)--(E);
+  \foreach \point in {A,B} {\fill[white] (\point) circle (2.35pt);
+                            \draw[blue!65!black,line width=.9pt] (\point) circle (2.1pt);}
+  \node[below left] at (O) {$0$};
+  \node[below] at (1,0) {$z_1$};
+  \node[below] at (2,0) {$\pi_2$};
+  \node[below] at (3,0) {$z_2$};
+  \node[below] at (6,0) {$\pi_2+\pi_1$};
+  \node[below] at (E) {$1$};
+  \draw[black,very thick] (4.45,2.58)--(4.98,2.58);
+  \node[right] at (5.03,2.58) {$\Phi=\Lambda_V$};
+  \draw[blue!65!black,line width=1.05pt,dashed] (4.45,2.15)--(4.98,2.15);
+  \node[right] at (5.03,2.15) {$\Lambda_W$};
+\end{tikzpicture}
+\caption{Limiting Lorenz polygons for $X_C/\delta$ and $X_H/\delta$
+(schematic). The solid cold polygon $\Phi=\Lambda_V$ changes slope at
+$\pi_2$ and $\pi_2+\pi_1$. The dashed hot polygon $\Lambda_W$ joins its
+heights at $0,z_1,z_2,1$. Circles mark the two internal hot vertices.}\label{fig:contacts}
+\end{figure}
+
+To compare this time with all others, take any pair $(q,k)$ at reversal.
+Equations~\eqref{eq:localize} and~\eqref{eq:interval} give
+$k=O(\delta)$ and $q=q_0+O(\delta)$. On this interval $K_2$ increases
+and $K_1$ decreases by~\eqref{eq:slopes}. They are equal at $\bar q$.
+Since $k\le\min(K_1,K_2)$, the first time obeys
+\[
+ \Gamma t\ \ge\
+ \begin{cases}
+  -\log K_2(q,\delta)/g(q),&q\le\bar q,\\
+  -\log K_1(q,\delta)/g(q),&q\ge\bar q .
+ \end{cases}
+\]
+Both $K_j$ are positive at a reversal and $O(\delta)$ throughout the
+interval. The functions $g$ and $|\partial_qK_j|$ have positive lower
+bounds there and $g'$ is bounded. In~\eqref{eq:time-deriv},
+$K_j\log K_j\to0$ uniformly for $K_j>0$. The derivative of each time
+bound thus has the sign of $-\partial_qK_j$. From any feasible $q<\bar q$
+up to $\bar q$, $K_2$ stays positive and $-\log K_2/g$ strictly decreases.
+From $\bar q$ to any feasible $q>\bar q$, $K_1$ stays positive and
+$-\log K_1/g$ strictly increases. At $\bar q$ the two bounds agree
+and the curves meet at that time. Hence this is the first reversal on
+that path, and every other $q$ takes strictly longer. By
+Theorem~\ref{thm:graph} this also proves uniqueness among all generators.
+
+We have $q_*=\bar q$, the simple root in~\eqref{eq:quad}, and
+$T_*=-\log\bar k/g(\bar q)$. The analytic functions $\bar q,\bar k$
+satisfy $\bar q=q_0+Q\delta+O(\delta^2)$ and
+$\bar k=\kappa\delta+O(\delta^2)$. Substitute
+$\log\bar k=\log\delta+\log\kappa+O(\delta)$ and
+$1/g(\bar q)=1/g_0+O(\delta)$ to obtain~\eqref{eq:asymptotic}.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:residual}]
+Theorem~\ref{thm:near} gives $q_*=\bar q$. If $h\notin E_b$, then
+\eqref{eq:residual-Q} gives $q_*-q_0=Q\delta+O(\delta^2)$ with $Q\ne0$.
+If $h\in E_b$, the linear term vanishes. Using $q_*-q_0=O(\delta^2)$
+in the Taylor expansion of $P(q_*,\delta)=0$ at $q_0$ gives
+\[
+ 0=P(q_0,\delta)+[H_3^2n(q_0)+O(\delta)](q_*-q_0).
+\]
+Substituting~\eqref{eq:residual-P} gives the coefficient $A(b,h)>0$ in
+\eqref{eq:quadratic-displacement}. In either case $q_*\ne q_0$ for small
+positive $\delta$, so $u(q_*)\T H=-H_3(q_*-q_0)\ne0$. Since the fastest
+generator is unique, $\tv(\Gamma)<t(\Gamma G(q_0))$.
+\end{proof}
+
+\subsection{The exit-rate bound for a given deadline}
+\begin{proof}[Proof of Corollary~\ref{cor:timescale}]
+For $R\in\mathcal R_\Gamma$, the generator $R/\Gamma$ belongs to
+$\mathcal R_1$, and $t(R)=t(R/\Gamma)/\Gamma\ge T_*/\Gamma$.
+By Theorems~\ref{thm:graph} and~\ref{thm:finite}, some $G(q_*)$ attains
+$T_*$ in~\eqref{eq:main-time}. For each finite $\tau\ge T_*/\Gamma$, set
+\[
+ R_\tau=\frac{T_*}{\tau}G(q_*),\qquad
+ \max_j[-(R_\tau)_{jj}]=\frac{T_*}{\tau}\le\Gamma .
+\]
+Since $e^{R_\tau t}=e^{G(q_*)T_*t/\tau}$, this generator first reverses
+at $t=\tau$.
+A reversal by a deadline $\tau>0$ requires $\Gamma\ge T_*/\tau$ by the
+lower bound, and $R_\tau$ attains this value.
+\end{proof}

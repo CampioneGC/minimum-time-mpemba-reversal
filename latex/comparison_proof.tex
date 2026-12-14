@@ -1,0 +1,60 @@
+\subsubsection{Why this choice of rates is fastest}\label{sec:example-proof}
+
+A finite reversal requires $1/2<q_-=38/67<q<q_+=11624/13801<1$.
+Substituting the bath weights in~\eqref{eq:uvw} and~\eqref{eq:g} gives
+\[
+ n(q)=\frac{10(3q^2+q+13)}{961},\qquad
+ g(q)=\frac{2(3q^2+q+13)}{25(6q+1)} .
+\]
+At reversal the largest cold ratio is at state 2 (Lemma~\ref{lem:coldorder}).
+At $z_1$ the test $Y_{H,3}\le bY_{C,2}$ gives $\omega\le U_1$. The bounds
+at $z_1$ and $z_2$, respectively, are
+\begin{equation}\label{eq:ex-caps}
+ U_1=\frac{5(3817+5184q-11758q^2)}{1785538},\qquad
+ U_2=\frac{-23750+49492q-10083q^2}{563146}.
+\end{equation}
+Indeed, $Y_{C,3}/\pi_3-Y_{C,1}/\pi_1$ has the sign of
+$\omega-q(47-28q)/961$. On $[1/2,1]$, $U_1$ decreases and
+$U_1(1/2)<1/100<q(47-28q)/961$ by concavity of the quadratic and its
+endpoint values. Thus the cold order at reversal is $(2,1,3)$. Testing
+$\{2,3\}$ at $z_2$ gives $\omega\le U_2$.
+
+The bounds meet at the positive root $q_*$ of~\eqref{eq:example-root},
+where $0.63<q_*<0.64$ and $\omega=U_1(q_*)=U_2(q_*)>0$. At this pair,
+$d_q(C)>0$ and~\eqref{eq:Y} put state 2 above state 1, and the preceding
+inequality puts state 1 above state 3. Both tests are equalities, so the
+hot ratios in order $(3,2,1)$ are the chord slopes of the cold curve
+through $0,z_1,z_2,1$. The cold vertices at $5/31$ and $30/31$ give
+$z_1<5/31<z_2<30/31$. Thus the slopes strictly decrease, as in
+Section~\ref{sec:near-proof}, and the hot chords lie below the cold curve.
+
+For $U_j>0$, put $K_j=U_j/(n+U_j)$ and $\tau_j=-\log K_j/g$.
+Every reversal satisfies $\Gamma t\ge\max_j\tau_j$. The pair just found
+attains both bounds. For $q>q_*$ with $U_1>0$, $U_1$ decreases,
+$n$ increases and $g$ decreases, so $\tau_1$ strictly increases. To the
+left of $q_*$, use the following bounds on $[1/2,13/20]$ where $U_2>0$,
+\[
+ g>6/25,\qquad |g'|<1/2,\qquad K_2<1/20,\qquad K'_2>1/3 .
+\]
+The first two follow from the formula for $g$ and
+$g'=2(18q^2+6q-77)/[25(6q+1)^2]$. For the other two put
+$D=7497q^2+55352q+52430$. Then
+\[
+ K_2=\frac{-10083q^2+49492q-23750}{D},\qquad
+ K'_2=\frac{17580(222382-39886q-52853q^2)}{D^2}.
+\]
+The positive numerator of $K'_2$ decreases and $D$ increases. Thus the
+upper bound on $K_2$ and the lower bound on $K'_2$ follow by evaluating
+at $13/20$. For $0<K_2<1/20$, $-K_2\log K_2\le(\log20)/20<3/20$.
+It follows that
+$gK'_2>2/25>3/40>|g'|(-K_2\log K_2)$, hence $\tau'_2<0$
+by~\eqref{eq:time-deriv}. For $q<q_*$ the bound $\tau_2$ exceeds the
+time at $q_*$, and for $q>q_*$ the bound $\tau_1$ exceeds it. Thus
+$q_*$ is the unique minimizer and $T_*=\log(1+n(q_*)/U_1(q_*))/g(q_*)$.
+
+At $q_0=21/29$ the hot order stays $(3,2,1)$ since $P_{q_0}H=0$.
+Here $0<U_1(q_0)<U_2(q_0)$, and at $\omega=U_1(q_0)$ the cold ratios
+again have order $(2,1,3)$. The hot curve meets the cold one at $z_1$
+and lies strictly below it at $z_2$. Since $K_1(q_0)=7625/316053$ and
+$g(q_0)=166/725$, the exact first time is
+$\Gamma t_0=(725/166)\log(316053/7625)$.

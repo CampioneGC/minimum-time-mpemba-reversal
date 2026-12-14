@@ -1,0 +1,104 @@
+\section{Preliminaries}\label{sec:model}
+\subsection{Comparing two Lorenz curves}\label{sec:lorenz-tests}
+
+For $0\le z\le1$, let $f_i$ be the fraction of state $i$ used. Put
+\begin{equation}\label{eq:lorenz}
+ F_z=\{f\in[0,1]^3:\pi\T f=z\},\qquad
+ \Lambda_V(z)=\max_{f\in F_z}f\T V,\qquad L_p(z)=z+\Lambda_{p-\pi}(z).
+\end{equation}
+For a signed vector $V$, draw one segment per state, of width $\pi_i$ and
+slope $V_i/\pi_i$, in decreasing order of slope. The resulting polygon
+is $\Lambda_V$. By concavity, $\Lambda_A\le\Lambda_B$ can be tested at
+the vertices of $\Lambda_A$ \citep[Sec.~2.1]{vom-ende-malvetti}. If
+$V\ne0$ sums to zero, its polygon starts with positive slope and has
+height zero at both ends, so $\Lambda_V(z)>0$ for $0<z<1$.
+For $A,B$ of equal total mass, Theorem~10 of \citet{vom-ende-dirr}
+gives the six tests
+\begin{equation}\label{eq:subset-general}
+ \Lambda_A\le\Lambda_B\quad\Longleftrightarrow\quad
+ \sum_{i\in S}A_i\le\Lambda_B(z_S),\quad z_S=\sum_{i\in S}\pi_i,
+ \quad \varnothing\ne S\subsetneq\{1,2,3\}.
+\end{equation}
+
+Write $H=p(h)-\pi$, $C=p(c)-\pi$ and $\cI=(q_-,q_+)$, where
+\begin{equation}\label{eq:qrange}
+ s(x,y)=\frac{1-xy}{x+y+xy},\quad
+ q_-=s(c,h),\quad q_0=s(b,h),\quad q_+=\frac{H_2+C_2}{H_3+C_3}.
+\end{equation}
+For $0<x<y<1$, both excited-state probabilities increase. Their changes
+\begin{equation}\label{eq:gibbs-slopes}
+ \big(p_2(y)-p_2(x),p_3(y)-p_3(x)\big)
+ =\frac{y-x}{Z(x)Z(y)}(1-xy,x+y+xy)
+\end{equation}
+have ratio $s(x,y)$. It follows that $H-C$ and $H+C$ both have signs
+$(-,+,+)$. For $x>b$, $p_i(x)/\pi_i$ increases strictly with $i$
+\citep[Supplemental Material, Sec.~S1]{vu-hayakawa}. The two initial
+Lorenz curves therefore have their internal vertices at
+\begin{equation}\label{eq:z}
+ z_1=\pi_3,\qquad z_2=\pi_2+\pi_3.
+\end{equation}
+The hot curve is higher there by $p_3(h)-p_3(c)>0$ and $p_1(c)-p_1(h)>0$.
+Linear interpolation puts the hot curve strictly above the cold for $0<z<1$.
+
+\subsection{A necessary condition on the slow mode}\label{sec:slow-obstruction}
+The generator satisfies
+\begin{equation}\label{eq:admissible}
+ R_{ij}\ge0\ (i\ne j),\qquad \one\T R=0,\qquad
+ R_{ij}\pi_j=R_{ji}\pi_i,\qquad -R_{jj}\le\Gamma .
+\end{equation}
+Use the inner product $\langle X,Y\rangle_{\pi^{-1}}=\sum_iX_iY_i/\pi_i$.
+The convex-function test with $f(x)=(x-1)^2$
+\citep[condition~(b)]{vu-hayakawa} gives the corresponding norm bound
+\begin{equation}\label{eq:norm-order}
+ p\preceq_\pi r\quad\Longrightarrow\quad \norm{p-\pi}\le\norm{r-\pi}.
+\end{equation}
+Initially $D_0=\norm H^2-\norm C^2=\langle H-C,H+C\rangle_{\pi^{-1}}>0$
+by~\eqref{eq:gibbs-slopes}. On the zero-sum plane $R$ is self-adjoint by
+detailed balance, with decay rates $0\le\lambda_s\le\lambda_f$ since
+$\sum_{i<j}R_{ij}\pi_j(f_i-f_j)^2\ge0$. For distinct rates choose $u$
+with $R\T u=-\lambda_s u$ and $\pi\T u=0$. Set $w=\diag(\pi)u$, $n=u\T w$.
+The slow projection is $P=wu\T/n$. Splitting each deviation into its
+two modes gives
+\begin{equation}\label{eq:spectral}
+\begin{aligned}
+ \norm{e^{Rt}H}^2-\norm{e^{Rt}C}^2
+  &= e^{-2\lambda_s t}\big[(1-\theta)D_s+\theta D_0\big],\\
+ D_s&=[u\T(H-C)][u\T(H+C)]/n,\qquad
+ \theta=e^{-2(\lambda_f-\lambda_s)t}.
+\end{aligned}
+\end{equation}
+At reversal the difference on the left must be nonpositive. Since $D_0>0$
+and $\theta>0$ at finite time, this requires $D_s<0$. For equal rates
+the difference is $e^{-2\lambda_s t}D_0>0$. On a connected path the slow
+eigenfunction is strictly monotone along the path. Conversely, a monotone
+nonconstant eigenfunction gives the slow mode
+\citep[Lemma~2.1 and Corollary~2.2]{chen-saloff-coste}.
+
+\begin{lemma}\label{lem:paths}
+If the graph is disconnected, or if it is a path with the ground state
+at one end, then $t(R)=+\infty$.
+\end{lemma}
+\begin{proof}
+With no edges both distributions are stationary. With a single edge and
+isolated state $j$, take $u_i=\mathbf1_{\{i=j\}}-\pi_j$, of decay rate
+zero. Then $nD_s=(H_j-C_j)(H_j+C_j)>0$. On a path ending at state 1,
+orient $u$ so $u_1$ is smallest. For $V=H-C$ and $V=H+C$,
+$u\T V=\sum_{i=2,3}(u_i-u_1)V_i>0$, so again $D_s>0$.
+\end{proof}
+
+\subsection{Poisson updates and resets to equilibrium}\label{sec:poisson}
+A Poisson clock of rate $\Gamma$ with update matrix $I+R/\Gamma$ gives
+the chain with generator $R$. Write $c_{ij}=R_{ij}\pi_j$ for the
+conductance of edge $ij$ and set
+\begin{equation}\label{eq:refresh}
+ B=\pi\one\T-I,\qquad \rho(R)=\min_{i<j}\frac{c_{ij}}{\pi_i\pi_j},
+ \qquad R_0=R-\rho(R)B .
+\end{equation}
+At rate one, $B$ replaces the current state by a draw from $\pi$.
+For a zero-sum vector $V$, $BV=-V$, so the reset formula
+\citep[Theorem~2.1]{avrachenkov-restart} reads
+\begin{equation}\label{eq:reset-law}
+ e^{Rt}V=e^{-\rho(R)t}e^{R_0t}V .
+\end{equation}
+By Hermite--Lindemann, $\log y$ is transcendental for every algebraic
+$0<y<1$ \citep[Sec.~1.2]{baker}.

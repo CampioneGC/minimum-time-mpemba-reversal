@@ -1,0 +1,106 @@
+\begin{thebibliography}{17}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Teza et~al.(2026)Teza, Bechhoefer, Lasanta, Raz, and Vucelja]{teza-review}
+Gianluca Teza, John Bechhoefer, Antonio Lasanta, Oren Raz, and Marija Vucelja.
+\newblock Speedups in nonequilibrium thermal relaxation: {Mpemba} and related effects.
+\newblock \emph{Physics Reports}, 1164:\penalty0 1--97, 2026.
+\newblock \doi{10.1016/j.physrep.2025.10.009}.
+
+\bibitem[Kumar and Bechhoefer(2020)]{kumar-bechhoefer}
+Avinash Kumar and John Bechhoefer.
+\newblock Exponentially faster cooling in a colloidal system.
+\newblock \emph{Nature}, 584:\penalty0 64--68, 2020.
+\newblock \doi{10.1038/s41586-020-2560-x}.
+
+\bibitem[Renes(2016)]{renes}
+Joseph~M. Renes.
+\newblock Relative submajorization and its use in quantum resource theories.
+\newblock \emph{Journal of Mathematical Physics}, 57:\penalty0 122202, 2016.
+\newblock \doi{10.1063/1.4972295}.
+
+\bibitem[Sun et~al.(2006)Sun, Boyd, Xiao, and Diaconis]{sun-mixing}
+Jun Sun, Stephen Boyd, Lin Xiao, and Persi Diaconis.
+\newblock The fastest mixing {Markov} process on a graph and a connection to a maximum variance unfolding problem.
+\newblock \emph{SIAM Review}, 48\penalty0 (4):\penalty0 681--699, 2006.
+\newblock \doi{10.1137/S0036144504443821}.
+
+\bibitem[Lu and Raz(2017)]{lu-raz}
+Zhiyue Lu and Oren Raz.
+\newblock Nonequilibrium thermodynamics of the {Markovian Mpemba} effect and its inverse.
+\newblock \emph{Proceedings of the National Academy of Sciences of the United States of America}, 114\penalty0 (20):\penalty0 5083--5088, 2017.
+\newblock \doi{10.1073/pnas.1701264114}.
+
+\bibitem[Klich et~al.(2019)Klich, Raz, Hirschberg, and Vucelja]{klich}
+Israel Klich, Oren Raz, Ori Hirschberg, and Marija Vucelja.
+\newblock {Mpemba} index and anomalous relaxation.
+\newblock \emph{Physical Review X}, 9:\penalty0 021060, 2019.
+\newblock \doi{10.1103/PhysRevX.9.021060}.
+
+\bibitem[Avitan et~al.(2026)Avitan, Factor, and Gelbwaser-Klimovsky]{avitan}
+Ido Avitan, Roee Factor, and David Gelbwaser-Klimovsky.
+\newblock Necessary conditions for the {Markovian Mpemba} effect.
+\newblock \href{https://arxiv.org/abs/2603.04567}{arXiv:2603.04567}, 2026.
+
+\bibitem[Gelbwaser-Klimovsky(2026)]{gelb-protocol}
+David Gelbwaser-Klimovsky.
+\newblock Efficient protocol for the {Markovian Mpemba} effect in {$N$}-level systems.
+\newblock \href{https://arxiv.org/abs/2609.09988}{arXiv:2609.09988}, 2026.
+
+\bibitem[Busiello et~al.(2021)Busiello, Gupta, and Maritan]{busiello}
+Daniel~Maria Busiello, Deepak Gupta, and Amos Maritan.
+\newblock Inducing and optimizing {Markovian Mpemba} effect with stochastic reset.
+\newblock \emph{New Journal of Physics}, 23:\penalty0 103012, 2021.
+\newblock \doi{10.1088/1367-2630/ac2922}.
+
+\bibitem[Wang and Lu(2026)]{wang-lu}
+Yubo Wang and Zhiyue Lu.
+\newblock Slow is fast: Raising barriers to accelerate thermal relaxation.
+\newblock \href{https://arxiv.org/abs/2607.11877}{arXiv:2607.11877}, 2026.
+
+\bibitem[Taye(2026)]{taye}
+Mesfin Taye.
+\newblock {Mpemba} effect as an entropy-production race: Finite-amplitude bounds on crossing times in {Markovian} relaxation.
+\newblock \href{https://arxiv.org/abs/2610.40704}{arXiv:2610.40704}, 2026.
+
+\bibitem[Vu and Hayakawa(2025)]{vu-hayakawa}
+Tan~Van Vu and Hisao Hayakawa.
+\newblock Thermomajorization {Mpemba} effect.
+\newblock \emph{Physical Review Letters}, 134:\penalty0 107101, 2025.
+\newblock \doi{10.1103/PhysRevLett.134.107101}.
+
+\bibitem[vom Ende and Malvetti(2024)]{vom-ende-malvetti}
+Frederik vom Ende and Emanuel Malvetti.
+\newblock The thermomajorization polytope and its degeneracies.
+\newblock \emph{Entropy}, 26\penalty0 (2):\penalty0 106, 2024.
+\newblock \doi{10.3390/e26020106}.
+
+\bibitem[vom Ende and Dirr(2022)]{vom-ende-dirr}
+Frederik vom Ende and Gunther Dirr.
+\newblock The {$d$}-majorization polytope.
+\newblock \emph{Linear Algebra and its Applications}, 649:\penalty0 152--185, 2022.
+\newblock \doi{10.1016/j.laa.2022.05.005}.
+
+\bibitem[Chen and Saloff-Coste(2014)]{chen-saloff-coste}
+Guan-Yu Chen and Laurent Saloff-Coste.
+\newblock Spectral computations for birth and death chains.
+\newblock \emph{Stochastic Processes and their Applications}, 124\penalty0 (1):\penalty0 848--882, 2014.
+\newblock \doi{10.1016/j.spa.2013.10.002}.
+
+\bibitem[Avrachenkov et~al.(2013)Avrachenkov, Piunovskiy, and Zhang]{avrachenkov-restart}
+Konstantin Avrachenkov, Alexey Piunovskiy, and Yi~Zhang.
+\newblock {Markov} processes with restart.
+\newblock \emph{Journal of Applied Probability}, 50\penalty0 (4):\penalty0 960--968, 2013.
+\newblock \doi{10.1239/jap/1389370093}.
+
+\bibitem[Baker and W{\"u}stholz(2007)]{baker}
+A.~Baker and G.~W{\"u}stholz.
+\newblock \emph{Logarithmic Forms and Diophantine Geometry}, volume~9 of \emph{New Mathematical Monographs}.
+\newblock Cambridge University Press, 2007.
+\newblock \doi{10.1017/CBO9780511542862}.
+
+\end{thebibliography}

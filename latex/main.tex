@@ -1,0 +1,230 @@
+% Compile with pdfLaTeX. The distributed main.bbl suffices for a clean build.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1.02in,top=.98in,bottom=.97in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage[unicode,hidelinks]{hyperref}
+\providecommand*{\doi}[1]{doi:\,\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\newcommand{\paperkeywords}{Mpemba effect, thermomajorization, reversible Markov chains, Lorenz curves}
+\hypersetup{pdftitle={Minimum time for a Mpemba reversal in a three-state Markov chain with bounded exit rates},
+  pdfauthor={Cang Gu},pdfsubject={Reversible Markov chains and optimal thermal relaxation},
+  pdfkeywords={\paperkeywords}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\norm}[1]{\lVert #1\rVert_{\pi^{-1}}}
+\newcommand{\tv}{t_{\ast}}
+\newcommand{\cC}{\mathcal C}
+\newcommand{\cI}{\mathcal I}
+\newcommand{\kb}{k_{\mathrm B}}
+\DeclareMathOperator{\ext}{ext}
+\setlength{\emergencystretch}{1.15em}
+\setcounter{tocdepth}{1}
+\raggedbottom
+\title{Minimum time for a Mpemba reversal in a three-state Markov chain with bounded exit rates}
+\author{Cang Gu\textsuperscript{a}\\[.2em]
+  {\small\textsuperscript{a}\,School of Advanced Materials and Nanotechnology, Xidian University, Xi’an, 710126, China}}
+\date{}
+\makeatletter
+\renewcommand{\@maketitle}{\begin{center}
+  {\LARGE\bfseries\@title\par}
+  \ifx\@author\@empty\else\vspace{.8em}{\large\begin{tabular}[t]{c}\@author\end{tabular}\par}\fi
+  \ifx\@date\@empty\else\vspace{.5em}{\@date\par}\fi
+\end{center}\vspace{.3em}}
+\makeatother
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Two Gibbs distributions at different temperatures relax in the same colder
+bath. They follow the same irreducible, reversible Markov chain on three
+equally spaced energy levels, with constant transition rates and a common
+upper bound on the total rate out of each level. We determine how soon
+the Lorenz curve of the hotter distribution can lie everywhere at or below
+that of the cooler one. A finite search gives the minimum time and all
+rates that attain it. The minimum is positive and inversely proportional
+to the rate bound. Every optimal chain has just two edges, each joining
+an excited level to the ground level. Only the highest level reaches the
+bound.
+
+With the bath and hotter initial temperatures fixed, the minimum time
+diverges logarithmically as the cooler initial temperature approaches the
+bath temperature. When this difference is sufficiently small, the optimal
+rates are unique. Both interior vertices of the hot Lorenz curve then
+touch the cold curve at first reversal. These contacts determine the rates
+through an equation of degree at most two. In this temperature range, any
+rates for which the hotter initial state has zero amplitude in the slowest
+relaxation mode give a strictly later reversal.
+\par\smallskip\noindent\textit{Keywords.} \paperkeywords
+\end{abstract}
+
+\section{Introduction}\label{sec:introduction}
+An initially hotter system can overtake a cooler one on the way to
+equilibrium in the same bath~\citep{teza-review}. Kumar and
+Bechhoefer~\cite{kumar-bechhoefer} observed this Mpemba effect in a
+colloidal double-well experiment. A suitably chosen hotter preparation
+relaxed exponentially faster than a cooler one. To assign a time to
+such a reversal, we need a way to compare the two distributions while
+they are still cooling.
+
+States $1,2,3$ have energies $0,\varepsilon,2\varepsilon$, with
+$\varepsilon>0$. At the bath, cold and hot temperatures
+$0<T_b<T_c<T_h<\infty$, let $b,c,h$ be the corresponding values of
+$x(T)=\exp[-\varepsilon/(\kb T)]$, where $\kb$ is Boltzmann's constant.
+The cold, hot and bath states are $p(c),p(h),\pi$, where
+\begin{equation}\label{eq:gibbs}
+ 0<b<c<h<1,\qquad Z(x)=1+x+x^2,\qquad
+ p(x)=\frac{(1,x,x^2)\T}{Z(x)},\qquad \pi=p(b).
+\end{equation}
+Both preparations evolve with the same time-independent generator $R$,
+where $R_{ij}$ is the rate from $j$ to $i$. To draw the Lorenz curve of
+$p$ relative to $\pi$, sort the states by decreasing $p_i/\pi_i$ and give
+their segments widths $\pi_i$ and slopes $p_i/\pi_i$~\citep{renes}.
+Write $p\preceq_\pi r$ if the curve for $p$ lies at or below that for
+$r$ at every horizontal coordinate, called the capacity. Initially the hot
+curve lies strictly above the cold curve between their common endpoints.
+
+On a fixed graph with a bound on the weighted sum of rates, the fastest
+mixing rates maximize the spectral gap~\citep{sun-mixing}. Two preparations
+evolving under one generator share that gap. Lu and Raz~\cite{lu-raz}
+showed how the hotter state can
+relax faster at long times by carrying less of the slowest mode. Its
+amplitude vanishes in the strong Mpemba effect~\citep{klich}.
+For long-time anomalous cooling in three levels, Avitan et al.~\cite{avitan}
+gave necessary conditions on the rates and Gelbwaser-Klimovsky~\cite{gelb-protocol}
+gave a necessary and sufficient test. At finite times, a reset protocol
+can shorten the time to a crossing~\citep{busiello}, and varying kinetic
+barriers can bring one preparation closer to equilibrium at a prescribed
+time~\citep{wang-lu}.
+
+For a given generator, Taye~\cite{taye} bounded the first crossing of
+the relative entropies of two preparations. Vu and Hayakawa~\cite{vu-hayakawa}
+used the Lorenz order to compare all measures of departure from equilibrium
+that are monotone under stochastic maps preserving $\pi$. In their
+three-level example with unequal spacings, the crossings occurred at
+about $4.26$ for total variation, $8.43$ for relative entropy and $16.87$
+for the Lorenz order, in their time units~\citep[Fig.~3(a)]{vu-hayakawa}.
+They proved that suitable rates produce a reversal for prescribed energies
+and temperatures and asked how early such a reversal can occur.
+
+We ask which rates give the earliest reversal for the equally spaced
+levels in~\eqref{eq:gibbs}. Doubling every rate halves the time, so we
+fix an upper bound $\Gamma>0$ on the total rate out of each level.
+Let $\mathcal R_\Gamma$ consist of the irreducible generators satisfying
+detailed balance with $\pi$ and $-R_{jj}\le\Gamma$ for each $j$. The
+first reversal time for $R$ and its minimum over the allowed rates are
+\begin{equation}\label{eq:objective}
+ t(R)=\inf\{t\ge0:e^{Rt}p(h)\preceq_\pi e^{Rt}p(c)\},\qquad
+ \tv(\Gamma)=\inf_{R\in\mathcal R_\Gamma}t(R).
+\end{equation}
+Set $t(R)=+\infty$ if reversal never occurs and $T_*=\tv(1)$.
+Let $G(q)$ denote the generator on the path $2$--$1$--$3$ with rate one
+from $3$ to $1$ and $q=(u_1-u_3)/(u_2-u_1)$, where $u$ is a slow
+eigenfunction of its transpose. Write $g(q)$ for the fast decay rate
+minus the slow one. At $q_0$ the hot slow-mode amplitude vanishes.
+Equation~\eqref{eq:qrange} gives $q_0$ and $\cI=(q_-,q_+)$.
+Equations~\eqref{eq:G} and~\eqref{eq:g} give $G(q)$ and $g(q)$.
+
+\begin{theorem}\label{thm:graph}
+For $0<b<c<h<1$ and $\Gamma>0$, $0<\tv(\Gamma)<\infty$ and an irreducible
+generator attains the minimum. Each minimizer is $\Gamma G(q)$ for some
+$q\in\cI$. Its only edges are $1\leftrightarrow2$ and $1\leftrightarrow3$.
+Only state 3 reaches the exit-rate bound, with $R_{13}=\Gamma$.
+\end{theorem}
+
+\begin{theorem}\label{thm:finite}
+Algorithm~1 in Section~\ref{sec:procedure} gives a finite nonempty set
+$\cC\subset\cI$ and a number $0<K(q)<1$ for each $q\in\cC$ such that
+\begin{equation}\label{eq:main-time}
+ T_*=\min_{q\in\cC}\frac{-\log K(q)}{g(q)}.
+\end{equation}
+For each $q\in\cC$, $-\log K(q)/g(q)$ is the first reversal time of $G(q)$.
+The minimizing terms give all fastest generators $\Gamma G(q)$. The
+initial subdivision uses polynomials of degree at most two. The
+algorithm then tests the zeros of $g'$ and solves a scalar equation
+on intervals where its left side is monotone.
+\end{theorem}
+
+\begin{theorem}\label{thm:near}
+Fix $0<b<h<1$. There is a $\delta_0(b,h)\in(0,h-b]$ such that for
+$0<\delta=c-b<\delta_0(b,h)$ the fastest generator $\Gamma G(q_*)$ is
+unique. At first reversal the hot and cold likelihood ratios decrease
+strictly in the orders $(3,2,1)$ and $(2,1,3)$, respectively. Both
+internal hot vertices touch the cold curve, at $\pi_3$ and $\pi_2+\pi_3$.
+The polynomial~\eqref{eq:quad} has degree at most two over $\mathbb Q(b,c,h)$.
+Its simple root tending to $q_0$ is $q_*$. With $g_0=g(q_0)$,
+\begin{equation}\label{eq:asymptotic}
+ T_*=\frac{\log(1/\delta)-\log\kappa}{g_0}
+          +O_{b,h}\bigl(\delta\log(1/\delta)\bigr)
+ \qquad (\delta\downarrow0).
+\end{equation}
+Equation~\eqref{eq:kappa} gives $\kappa>0$.
+\end{theorem}
+
+\begin{corollary}\label{cor:timescale}
+For fixed $0<b<c<h<1$ and $\Gamma>0$, the earliest possible reversal occurs at
+\begin{equation}\label{eq:physical-time}
+ \tv(\Gamma)=\frac{T_*}{\Gamma}
+ =\frac{1}{\Gamma}\min_{q\in\cC}\frac{\log(1/K(q))}{g(q)} .
+\end{equation}
+For each finite $\tau\ge T_*/\Gamma$, some $R\in\mathcal R_\Gamma$ has
+$t(R)=\tau$. For a deadline $\tau>0$, the smallest exit-rate bound that
+allows reversal by $\tau$ is $T_*/\tau$.
+\end{corollary}
+
+For $(b,c,h)=(1/5,3/10,4/5)$, the fastest generator that cancels the
+hot slow mode takes $16.266544/\Gamma$. The minimum over all allowed
+generators is $12.990717/\Gamma$, a reduction of $20.14\%$
+(Section~\ref{sec:comparison}). For every fixed $b,h$, cancellation
+gives a strictly later reversal whenever $c$ is sufficiently close to
+$b$ (Corollary~\ref{cor:residual}).
+
+Suppose a three-edge chain gives a reversal. Removing the part that
+resets the chain to the bath distribution multiplies both Lorenz heights
+above the diagonal by the same factor. The order is preserved, and the
+remaining rates can be increased until one exit rate reaches the bound.
+A slow-mode comparison rules out paths with the ground state at an end.
+On the remaining path, fixing the highest level's exit rate leaves one
+parameter. For each value of that parameter the Lorenz inequalities are
+linear in a decreasing function of time. Polynomials of degree at most
+two mark the boundaries between cases. Checking these points and the
+stationary points within each interval gives the finite search. Near the
+bath, the two hot vertices give lower bounds on the time. One rises with
+the path parameter and the other falls, so their meeting gives the optimum.
+
+Section~\ref{sec:model} collects the Lorenz-curve tests and the facts
+about slow modes and resets used below. Section~\ref{sec:technical}
+derives the transition rates, gives the finite search and solves the
+contact equations near the bath. Section~\ref{sec:proofs} proves the
+main theorems and the formula for the rate bound at a given deadline.
+
+\input{preliminaries}
+
+\section{Transition rates and first reversal times}\label{sec:technical}
+\input{structure}
+\input{first_time}
+\input{near_bath}
+\input{comparison}
+
+\input{proofs}
+
+\medskip
+\noindent\textit{Use of generative AI.} The author chose the research
+direction, developed the main ideas, and formulated the theorems,
+propositions, and lemmas. OpenAI's ChatGPT (Codex) devised the proof
+strategies and worked out the proofs in full. It also helped draft and edit
+the manuscript.
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}

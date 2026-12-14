@@ -1,0 +1,161 @@
+\subsection{Two contacts near the bath}\label{sec:near}
+
+Fix $0<b<h<1$ and put $c=b+\delta$. Constants in the estimates may
+depend on $b,h$. Set
+\begin{equation}\label{eq:linearV}
+ D=p'(b),\qquad \alpha=D_2-q_0D_3
+       =D_3[s(b,b)-q_0]>0,\qquad V=\alpha v(q_0).
+\end{equation}
+Both endpoints $q_\pm$ in~\eqref{eq:qrange} are analytic in $\delta$ and
+equal $q_0$ at zero. Hence $q=q_0+O(\delta)$ for every reversing path.
+At reversal, \eqref{eq:norm-order} and the eigenvalues $1,k$ of
+$P_q+k(I-P_q)$ give
+\begin{equation}\label{eq:localize}
+ k\norm H\le\norm{X_H}\le\norm{X_C}\le\norm C=O(\delta).
+\end{equation}
+Thus $k=O(\delta)$. Substituting $C=\delta D+O(\delta^2)$ and
+$q=q_0+O(\delta)$ in~\eqref{eq:X} gives, uniformly at reversal,
+\begin{equation}\label{eq:cold-limit}
+ X_C/\delta=V+O(\delta).
+\end{equation}
+The ratios $V_i/\pi_i=\alpha u_i(q_0)/n(q_0)$ decrease strictly in
+the order $(2,1,3)$. For small $\delta>0$ the cold ratios have this
+order at every reversal. The cold heights at $z_1,z_2$ are then
+$bX_{C,2}$ and $X_{C,2}+b^2X_{C,1}$. Comparing these heights with
+the hot subsets $\{3\}$ and $\{2,3\}$ gives $M_j=T_j(X_H,X_C)\le0$, where
+\begin{equation}\label{eq:two-tests}
+ T_1(A,B)=A_3-bB_2,\qquad
+ T_2(A,B)=A_2+A_3-B_2-b^2 B_1 .
+\end{equation}
+
+\subsubsection{Solving the two contact equations}\label{sec:contact-geometry}
+
+At $(q,k,\delta)=(q_0,0,0)$ both $M_j$ vanish. They are affine in $k$,
+with derivatives $H_3>0$ and $H_2+H_3>0$ there. Nearby $M_j\le0$ is
+equivalent to $k\le K_j(q,\delta)$, where the root $K_j$ is analytic.
+Since $P_qH=v(q)H_3(q_0-q)$, at $(q,\delta)=(q_0,0)$
+\begin{equation}\label{eq:slopes}
+ \partial_q K_1=v_3(q_0)<0,\qquad
+ \partial_q K_2=-\frac{H_3 v_1(q_0)}{H_2+H_3}>0 .
+\end{equation}
+Here $m(q_0)>0$ by~\eqref{eq:interval}. The opposite signs give, by the
+implicit function theorem, a unique analytic solution near $(q_0,0)$
+of $K_1(\bar q,\delta)=K_2(\bar q,\delta)=\bar k$, with
+$(\bar q(0),\bar k(0))=(q_0,0)$.
+
+Put $Q=\bar q'(0)$ and $\kappa=\bar k'(0)$. Differentiate~\eqref{eq:X}
+at $\delta=0$ with $q=\bar q(\delta)$ and $k=\bar k(\delta)$. The cold
+derivative is $V$ from~\eqref{eq:linearV}, and the hot derivative is
+\begin{equation}\label{eq:Wderiv}
+ W=\kappa H-QH_3 v(q_0).
+\end{equation}
+Differentiating $M_1=M_2=0$ gives the heights of $\Phi=\Lambda_V$ at $z_1,z_2$,
+\begin{equation}\label{eq:chord}
+ W_3=\Phi(z_1)=bV_2,\qquad W_2+W_3=\Phi(z_2)=V_2+b^2V_1,
+ \qquad W_1=-\Phi(z_2).
+\end{equation}
+Both heights are positive because $V$ is nonzero and has zero sum.
+Write $\ell_i=H_i/\pi_i$. Then $\ell_3>\ell_2>\ell_1$,
+$\ell\T v(q_0)=0$ and $u(q_0)\T v(q_0)=1$. Taking the scalar products
+of~\eqref{eq:Wderiv} with $\ell$ and $u(q_0)$ gives
+\begin{equation}\label{eq:kappa}
+ \kappa=\frac{(\ell_3-\ell_2)\Phi(z_1)+(\ell_2-\ell_1)\Phi(z_2)}
+                  {\norm{H}^2}>0,\qquad
+ Q=-\frac{u(q_0)\T W}{H_3}.
+\end{equation}
+Thus $0<\bar k<1$ for small $\delta>0$. Section~\ref{sec:near-proof}
+proves that this pair gives the earliest reversal.
+
+\subsubsection{An equation for the optimal rates}
+For the given $b,c,h$ we can compute $\bar q$ from a polynomial. In the
+two tests~\eqref{eq:two-tests}, put
+\[
+ d_j=T_j(H,C),\qquad A_j(q)=T_j\big(w(q)d_q(H),w(q)d_q(C)\big)
+ \qquad(j=1,2).
+\]
+For small $\delta$, $d_1,d_2>0$. Eliminate $\omega$ from
+$A_j(q)+d_j\omega=0$ and take the root $\bar q$ tending to $q_0$,
+\begin{equation}\label{eq:quad}
+ A_1(q)d_2-A_2(q)d_1=0,\qquad
+ \bar U=-A_1(\bar q)/d_1,\qquad \bar k=\frac{\bar U}{\bar U+n(\bar q)} .
+\end{equation}
+The polynomial in $q$ has degree at most two and coefficients in
+$\mathbb Q(b,c,h)$. At $K_1=K_2$, the difference of the two slopes in $(q,\omega)$
+coordinates is $\partial_k\omega\,(\partial_qK_1-\partial_qK_2)$. Since $\partial_k\omega=n/(1-k)^2>0$
+and~\eqref{eq:slopes} gives distinct derivatives, the root is simple.
+
+\subsection{The hot slow mode at the fastest rates}\label{sec:residual}
+Since $B=-I$ on zero-sum vectors, adding $\rho B$ preserves the slow
+eigenspace. The hot slow mode vanishes precisely when $d_q(H)=H_3(q_0-q)=0$.
+At $q_0$ the largest allowed $\gamma$ is $\Gamma$, attained at $\rho=0$
+(Section~\ref{sec:graph-proof}). Thus Proposition~\ref{prop:upper} gives
+the fastest time among rates that cancel this mode.
+
+\begin{corollary}\label{cor:residual}
+Fix $0<b<1$ and define
+\begin{equation}\label{eq:exceptional-hot}
+ F_b(q)=1-b-b^3-b(1-b+b^2)q-b^3q^2,\qquad
+ E_b=\{h\in(b,1):F_b(s(b,h))=0\}.
+\end{equation}
+For each fixed $h\in(b,1)$ and all sufficiently small $\delta=c-b>0$, the hot
+slow-mode amplitude at the unique fastest generator is nonzero, and
+\[
+ \tv(\Gamma)=t(\Gamma G(q_*))<t(\Gamma G(q_0)).
+\]
+There is at most one $h$ in $E_b$. For $h\notin E_b$ the two parameters
+satisfy $q_*-q_0=Q\delta+O(\delta^2)$ with $Q\ne0$. For $h\in E_b$,
+\begin{equation}\label{eq:quadratic-displacement}
+ q_*-q_0=A(b,h)\delta^2+O(\delta^3),\qquad
+ A(b,h)=\frac{b^3\alpha\,(w_2D_3-w_3D_2)}{H_3^2 n(q_0)}>0 ,
+\end{equation}
+where $w=w(q_0)$ and $D,\alpha$ are defined in~\eqref{eq:linearV}.
+\end{corollary}
+
+We first compute $\bar q'(0)$. Put $m_0=m(q_0)$ and $w=w(q_0)$.
+Since the entries of $W$ sum to zero, \eqref{eq:chord} gives
+\[
+ u(q_0)\T W=W_2-q_0W_3=[1-b(1+q_0)]V_2+b^2V_1 .
+\]
+Here $V_2=\alpha\pi_2(1-m_0)/n(q_0)>0$ and
+$V_1/V_2=-m_0/[b(1-m_0)]$. Using these identities and
+$1-m_0=(1+b^2+b^2q_0)/Z(b)$ in~\eqref{eq:kappa} gives
+\begin{equation}\label{eq:residual-Q}
+ Q=-\frac{V_2}{H_3}\left(1-bq_0-\frac{b}{1-m_0}\right)
+   =-\frac{V_2}{H_3}\frac{F_b(q_0)}{1+b^2+b^2q_0}.
+\end{equation}
+For $q>0$, $F'_b(q)=-b(1-b+b^2)-2b^3q<0$. Also $s(b,h)$ decreases
+strictly as $h$ increases. Thus $F_b(s(b,h))=0$, and hence $Q=0$,
+can hold for at most one $h$.
+
+Suppose $h\in E_b$. Write $P(q,\delta)=A_1(q)d_2-A_2(q)d_1$ for the
+polynomial in~\eqref{eq:quad}. At $\delta=0$, $C=0$ and
+$d_q(H)=H_3(q_0-q)$, giving
+\[
+ P(q,0)=H_3^2(q_0-q)[q_0w_3(q)-w_2(q)],\qquad
+ \partial_qP(q_0,0)=H_3^2n(q_0)>0 .
+\]
+For the derivative we used $w_2-q_0w_3=u(q_0)\T w=n(q_0)$.
+Now fix $q=q_0$ and vary $\delta$. Since $P_{q_0}H=0$, the two tests give
+\[
+ P(q_0,\delta)=d_{q_0}(C)
+ \big\{H_3([1-b(1+q_0)]w_2+b^2w_1)+b^3(w_3C_2-w_2C_3)\big\}.
+\]
+The coefficient of $H_3$ is zero by $Q=0$ and $V=\alpha w/n(q_0)$.
+Substituting $d_{q_0}(C)=\alpha\delta+O(\delta^2)$ leaves
+\begin{equation}\label{eq:residual-P}
+ P(q_0,\delta)=-b^3\alpha(w_2D_3-w_3D_2)\delta^2+O(\delta^3).
+\end{equation}
+The coefficient of $-\delta^2$ is positive since $w_2>0>w_3$ and
+$D_2,D_3>0$ by~\eqref{eq:gibbs-slopes}.
+
+For example, $b=3/5$ gives $125F_b(q)=23-57q-27q^2$. Its positive root
+$q_0=(7\sqrt{13}-19)/18$ corresponds to $h=(21\sqrt{13}-3)/106$.
+Equation~\eqref{eq:quadratic-displacement} gives $A(b,h)\simeq1.94889819$.
+The script \texttt{anc/check\_contact.py --quadratic} computes
+$(q_*-q_0)/\delta^2$ from the two evolved distributions.
+
+At $c=b$ the cold state stays at $\pi$. Invertibility of $e^{Rt}$ keeps
+the hot state distinct from $\pi$ at finite time. In temperature units,
+$\eta=(T_c-T_b)/T_b$ gives $\delta=b\log(1/b)\eta+O(\eta^2)$.
+In~\eqref{eq:asymptotic} the coefficient of $\log(1/\eta)$ is $1/g(q_0)$
+and the constant is $-\log[\kappa b\log(1/b)]/g(q_0)$.
